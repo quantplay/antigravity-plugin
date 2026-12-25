@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "quantplay": {
+      "serverUrl": "https://mcp.quantplay.tech/mcp/readonly"
+    }
+  }
+}

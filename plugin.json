@@ -1,0 +1,35 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "quantplay",
+  "displayName": "Quantplay",
+  "version": "1.0.2",
+  "description": "Your Indian broker accounts in plain English: P&L, positions, holdings, orders, margins and option chains across 10+ brokers.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "What's my P&L today across all my broker accounts?",
+    "Which of my holdings are down more than 15% from my average price?",
+    "Show the NIFTY option chain for the nearest expiry"
+  ],
+  "author": {
+    "name": "Quantplay",
+    "url": "https://quantplay.tech"
+  },
+  "homepage": "https://www.quantplay.tech/blog/quantplay-mcp-server",
+  "repository": "https://github.com/quantplay/antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "zerodha",
+    "upstox",
+    "angel-one",
+    "kotak",
+    "trading",
+    "portfolio",
+    "pnl",
+    "option-chain",
+    "nifty",
+    "nse",
+    "india",
+    "broker",
+    "mcp"
+  ]
+}
